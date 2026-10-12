@@ -1,0 +1,54 @@
+# Local inputs and generated output
+artifacts/
+build/
+dist/
+output/
+scratch/
+tmp/
+roms/
+game-files/
+
+# Proprietary or generated scene data
+*.blend
+*.blend1
+*.fbx
+*.gltf
+*.glb
+*.obj
+*.psk
+*.pskx
+*.psa
+*.tga
+*.dds
+*.ubulk
+*.uexp
+*.uasset
+*.upk
+*.udk
+*.unr
+*.usx
+*.utx
+*.uax
+*.ukx
+*.xxx
+*.war
+*.iso
+*.xex
+
+# Reports that can contain expanded game-owned data
+*.jsonl
+*.jsonl.gz
+*.bin
+*.dat
+
+# Tooling
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+

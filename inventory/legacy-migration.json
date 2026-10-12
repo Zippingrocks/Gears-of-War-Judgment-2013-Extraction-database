@@ -1,0 +1,436 @@
+{
+  "generatedAt": "2026-10-12",
+  "mode": "copy-preserve-source",
+  "sourceRoot": "${GEARS_RESEARCH_ARCHIVE}",
+  "notes": [
+    "No source item was deleted or moved.",
+    "No proprietary package, decoded image, FBX, Blender, audio, or video payload was copied into Git.",
+    "Legacy tools and the folded database are byte-preserved; selected Jack reports replace machine-specific roots with portable tokens.",
+    "The prebuilt native decoder, Python caches, expanded UModel listings, and generated proof ZIP remain external-only."
+  ],
+  "items": [
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-database",
+      "source": "01_KNOWLEDGE_DATABASES/GOWJ_Xbox360_2013/GOWJ_Xbox360_2013_FOLDED_DATABASE.md",
+      "sourceBytes": 23637,
+      "sourceSha256": "5073ccfb5751e41e1f2b8d39f33bd22c0499b5545bc7d09f10a901db967e420b",
+      "destination": "research/legacy-imports/xbox360-2013/folded-database.md",
+      "destinationBytes": 23637,
+      "destinationSha256": "5073ccfb5751e41e1f2b8d39f33bd22c0499b5545bc7d09f10a901db967e420b",
+      "transform": "none"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-tool",
+      "source": "02_ACTIVE_TOOLS/GOWJ_Xbox360_2013/Source_Tree_Reconstruct_Tool_2026_06/gowj_source_tree_txt_reconstruct.js",
+      "sourceBytes": 18875,
+      "sourceSha256": "a244df4ff5e1de26dda1f8dc036d67aa1386cf9c2f4b0e43e0be6bb8bb500c7a",
+      "destination": "research/legacy-tools/xbox360-2013/source-tree-reconstruct/gowj_source_tree_txt_reconstruct.js",
+      "destinationBytes": 18875,
+      "destinationSha256": "a244df4ff5e1de26dda1f8dc036d67aa1386cf9c2f4b0e43e0be6bb8bb500c7a",
+      "transform": "none"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-texture-tool",
+      "source": "02_ACTIVE_TOOLS/GOWJ_TARGETED_TEXTURE_EXTRACTOR/gowj_targeted_asset_dump.py",
+      "sourceBytes": 55231,
+      "sourceSha256": "5254d0469ee46a7c40b52b5365253b29139253a793464264f5bd1af1cf7994b2",
+      "destination": "research/legacy-tools/xbox360-2013/targeted-texture-extractor/gowj_targeted_asset_dump.py",
+      "destinationBytes": 55231,
+      "destinationSha256": "5254d0469ee46a7c40b52b5365253b29139253a793464264f5bd1af1cf7994b2",
+      "transform": "none"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-texture-tool",
+      "source": "02_ACTIVE_TOOLS/GOWJ_TARGETED_TEXTURE_EXTRACTOR/LICENSE_libmspack_LGPL-2.1.txt",
+      "sourceBytes": 26430,
+      "sourceSha256": "a190dc9c8043755d90f8b0a75fa66b9e42d4af4c980bf5ddc633f0124db3cee7",
+      "destination": "research/legacy-tools/xbox360-2013/targeted-texture-extractor/LICENSE_libmspack_LGPL-2.1.txt",
+      "destinationBytes": 26430,
+      "destinationSha256": "a190dc9c8043755d90f8b0a75fa66b9e42d4af4c980bf5ddc633f0124db3cee7",
+      "transform": "none"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-texture-tool",
+      "source": "02_ACTIVE_TOOLS/GOWJ_TARGETED_TEXTURE_EXTRACTOR/MP_Skyline_PACKAGE_PROOF.json",
+      "sourceBytes": 27632,
+      "sourceSha256": "40fa514b42c381c365ac3e4ae1685aa12f15afd1bb8b0bcc2c6e87c9a1363210",
+      "destination": "research/legacy-tools/xbox360-2013/targeted-texture-extractor/MP_Skyline_PACKAGE_PROOF.json",
+      "destinationBytes": 27632,
+      "destinationSha256": "40fa514b42c381c365ac3e4ae1685aa12f15afd1bb8b0bcc2c6e87c9a1363210",
+      "transform": "none"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-texture-tool",
+      "source": "02_ACTIVE_TOOLS/GOWJ_TARGETED_TEXTURE_EXTRACTOR/MP_Skyline_TEXTURE_MIP_MANIFEST.json",
+      "sourceBytes": 1403080,
+      "sourceSha256": "2543be1c569cf68a990217018f7c0f0c74a1e3c91a22fb0c2b0a23d0b52fa361",
+      "destination": "research/legacy-tools/xbox360-2013/targeted-texture-extractor/MP_Skyline_TEXTURE_MIP_MANIFEST.json",
+      "destinationBytes": 1403080,
+      "destinationSha256": "2543be1c569cf68a990217018f7c0f0c74a1e3c91a22fb0c2b0a23d0b52fa361",
+      "transform": "none"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-texture-tool",
+      "source": "02_ACTIVE_TOOLS/GOWJ_TARGETED_TEXTURE_EXTRACTOR/NATIVE_DECODER_BUILD_NOTES.txt",
+      "sourceBytes": 1050,
+      "sourceSha256": "09d00ad58f2625bf74f8fe31a5df871129ec1b6a6a7679176794d99c09b7302c",
+      "destination": "research/legacy-tools/xbox360-2013/targeted-texture-extractor/NATIVE_DECODER_BUILD_NOTES.txt",
+      "destinationBytes": 1050,
+      "destinationSha256": "09d00ad58f2625bf74f8fe31a5df871129ec1b6a6a7679176794d99c09b7302c",
+      "transform": "none"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-texture-tool",
+      "source": "02_ACTIVE_TOOLS/GOWJ_TARGETED_TEXTURE_EXTRACTOR/PROVEN_TEST_RESULTS.json",
+      "sourceBytes": 1761,
+      "sourceSha256": "f65a3ffe377c600321e165d9dd2d6769da7e329b26e15973a4430689d99d69a1",
+      "destination": "research/legacy-tools/xbox360-2013/targeted-texture-extractor/PROVEN_TEST_RESULTS.json",
+      "destinationBytes": 1761,
+      "destinationSha256": "f65a3ffe377c600321e165d9dd2d6769da7e329b26e15973a4430689d99d69a1",
+      "transform": "none"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-texture-tool",
+      "source": "02_ACTIVE_TOOLS/GOWJ_TARGETED_TEXTURE_EXTRACTOR/README_FIRST.txt",
+      "sourceBytes": 3660,
+      "sourceSha256": "96604cff4fb8858eac15e9d3f934d7b2321598a36382456643338d07503aa911",
+      "destination": "research/legacy-tools/xbox360-2013/targeted-texture-extractor/README_FIRST.txt",
+      "destinationBytes": 3660,
+      "destinationSha256": "96604cff4fb8858eac15e9d3f934d7b2321598a36382456643338d07503aa911",
+      "transform": "none"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-texture-tool",
+      "source": "02_ACTIVE_TOOLS/GOWJ_TARGETED_TEXTURE_EXTRACTOR/requirements.txt",
+      "sourceBytes": 25,
+      "sourceSha256": "35495890376065aecbf0f02446cf43a55d34cf79b01894165d4f2fbfdb36a0e6",
+      "destination": "research/legacy-tools/xbox360-2013/targeted-texture-extractor/requirements.txt",
+      "destinationBytes": 25,
+      "destinationSha256": "35495890376065aecbf0f02446cf43a55d34cf79b01894165d4f2fbfdb36a0e6",
+      "transform": "none"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-texture-tool",
+      "source": "02_ACTIVE_TOOLS/GOWJ_TARGETED_TEXTURE_EXTRACTOR/RUN_GOWJ_TARGETED_ASSET_DUMP.bat",
+      "sourceBytes": 2925,
+      "sourceSha256": "1af4ba0dab203ff6ec86bd77aea0c0d4f8ef7d0be59d7fabbc9d8e8dac9265b5",
+      "destination": "research/legacy-tools/xbox360-2013/targeted-texture-extractor/RUN_GOWJ_TARGETED_ASSET_DUMP.bat",
+      "destinationBytes": 2925,
+      "destinationSha256": "1af4ba0dab203ff6ec86bd77aea0c0d4f8ef7d0be59d7fabbc9d8e8dac9265b5",
+      "transform": "none"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-texture-tool",
+      "source": "02_ACTIVE_TOOLS/GOWJ_TARGETED_TEXTURE_EXTRACTOR/RUN_MANIFEST_ONLY.bat",
+      "sourceBytes": 275,
+      "sourceSha256": "3b6e49952ecd427cf0a75ec502b35328c39ecec468c5b18f6a8ba85255cad52c",
+      "destination": "research/legacy-tools/xbox360-2013/targeted-texture-extractor/RUN_MANIFEST_ONLY.bat",
+      "destinationBytes": 275,
+      "destinationSha256": "3b6e49952ecd427cf0a75ec502b35328c39ecec468c5b18f6a8ba85255cad52c",
+      "transform": "none"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-texture-tool",
+      "source": "02_ACTIVE_TOOLS/GOWJ_TARGETED_TEXTURE_EXTRACTOR/VERSION.json",
+      "sourceBytes": 361,
+      "sourceSha256": "421f1a79cd85540a79e9b4ab473601c4709f713f10d27e97d5b147a29b3ba7eb",
+      "destination": "research/legacy-tools/xbox360-2013/targeted-texture-extractor/VERSION.json",
+      "destinationBytes": 361,
+      "destinationSha256": "421f1a79cd85540a79e9b4ab473601c4709f713f10d27e97d5b147a29b3ba7eb",
+      "transform": "none"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-texture-tool",
+      "source": "02_ACTIVE_TOOLS/GOWJ_TARGETED_TEXTURE_EXTRACTOR/native_source/lzx.h",
+      "sourceBytes": 10516,
+      "sourceSha256": "53bdf5734c7166c9e46de6c87027140c8fc19be98135ca121f4b61ae6fb84ad6",
+      "destination": "research/legacy-tools/xbox360-2013/targeted-texture-extractor/native_source/lzx.h",
+      "destinationBytes": 10516,
+      "destinationSha256": "53bdf5734c7166c9e46de6c87027140c8fc19be98135ca121f4b61ae6fb84ad6",
+      "transform": "none"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-texture-tool",
+      "source": "02_ACTIVE_TOOLS/GOWJ_TARGETED_TEXTURE_EXTRACTOR/native_source/lzxd.c",
+      "sourceBytes": 35246,
+      "sourceSha256": "6e466996ee66fa0eb3d86da1be2cb3bc6569a4df7c72392ac08893806d2e8ada",
+      "destination": "research/legacy-tools/xbox360-2013/targeted-texture-extractor/native_source/lzxd.c",
+      "destinationBytes": 35246,
+      "destinationSha256": "6e466996ee66fa0eb3d86da1be2cb3bc6569a4df7c72392ac08893806d2e8ada",
+      "transform": "none"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-texture-tool",
+      "source": "02_ACTIVE_TOOLS/GOWJ_TARGETED_TEXTURE_EXTRACTOR/native_source/readbits.h",
+      "sourceBytes": 8367,
+      "sourceSha256": "6da79652195d5cfd7323de246a4843de4df42c45cd6c0c7cce572c71fe64251c",
+      "destination": "research/legacy-tools/xbox360-2013/targeted-texture-extractor/native_source/readbits.h",
+      "destinationBytes": 8367,
+      "destinationSha256": "6da79652195d5cfd7323de246a4843de4df42c45cd6c0c7cce572c71fe64251c",
+      "transform": "none"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-texture-tool",
+      "source": "02_ACTIVE_TOOLS/GOWJ_TARGETED_TEXTURE_EXTRACTOR/native_source/readhuff.h",
+      "sourceBytes": 6446,
+      "sourceSha256": "b924296e24666621be3864d2de1f3f8c9fc422d1c1ca6bf07b8e40cdd9258388",
+      "destination": "research/legacy-tools/xbox360-2013/targeted-texture-extractor/native_source/readhuff.h",
+      "destinationBytes": 6446,
+      "destinationSha256": "b924296e24666621be3864d2de1f3f8c9fc422d1c1ca6bf07b8e40cdd9258388",
+      "transform": "none"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-texture-tool",
+      "source": "02_ACTIVE_TOOLS/GOWJ_TARGETED_TEXTURE_EXTRACTOR/native_source/system.h",
+      "sourceBytes": 1077,
+      "sourceSha256": "eb7089dd6a7a4b5c54f06496ebdb4475e850ae06786fb98d39b27f78db89a354",
+      "destination": "research/legacy-tools/xbox360-2013/targeted-texture-extractor/native_source/system.h",
+      "destinationBytes": 1077,
+      "destinationSha256": "eb7089dd6a7a4b5c54f06496ebdb4475e850ae06786fb98d39b27f78db89a354",
+      "transform": "none"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-texture-tool",
+      "source": "02_ACTIVE_TOOLS/GOWJ_TARGETED_TEXTURE_EXTRACTOR/native_source/wrapper.c",
+      "sourceBytes": 3818,
+      "sourceSha256": "2143c117b73ee2accec146467c1f9a6a9063fa8a80969fae822123698f829545",
+      "destination": "research/legacy-tools/xbox360-2013/targeted-texture-extractor/native_source/wrapper.c",
+      "destinationBytes": 3818,
+      "destinationSha256": "2143c117b73ee2accec146467c1f9a6a9063fa8a80969fae822123698f829545",
+      "transform": "none"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-report",
+      "source": "03_REPORTS_AND_PROOFS/GOWJ_Xbox360_2013/GOWJ_2012_04_23_Jack_Initial_Crack_2026_08_15/jack_cooked_package_inventory.csv",
+      "sourceBytes": 155573,
+      "sourceSha256": "61c0a7044240b6872e10fa0e4dd1e4d6c3d86ecf22a207a8ed8be8374c50f9ca",
+      "destination": "evidence/legacy-reports/xbox360-2013/jack-build/jack_cooked_package_inventory.csv",
+      "destinationBytes": 155573,
+      "destinationSha256": "61c0a7044240b6872e10fa0e4dd1e4d6c3d86ecf22a207a8ed8be8374c50f9ca",
+      "transform": "replace machine-specific roots with ${GOWJ_JACK_ORIGINAL_ROOT}, ${GOWJ_JACK_BUILD_ROOT}, ${GOWJ_JACK_REPORT_ROOT}, ${GOWJ_X360_ROOT}, and ${GOWJ_X360_DLC_ROOT}"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-report",
+      "source": "03_REPORTS_AND_PROOFS/GOWJ_Xbox360_2013/GOWJ_2012_04_23_Jack_Initial_Crack_2026_08_15/jack_file_extension_counts.csv",
+      "sourceBytes": 258,
+      "sourceSha256": "eeac0eb280d27ce4106fc96226a8a115651491068cec199304a86678e9c35e52",
+      "destination": "evidence/legacy-reports/xbox360-2013/jack-build/jack_file_extension_counts.csv",
+      "destinationBytes": 258,
+      "destinationSha256": "eeac0eb280d27ce4106fc96226a8a115651491068cec199304a86678e9c35e52",
+      "transform": "replace machine-specific roots with ${GOWJ_JACK_ORIGINAL_ROOT}, ${GOWJ_JACK_BUILD_ROOT}, ${GOWJ_JACK_REPORT_ROOT}, ${GOWJ_X360_ROOT}, and ${GOWJ_X360_DLC_ROOT}"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-report",
+      "source": "03_REPORTS_AND_PROOFS/GOWJ_Xbox360_2013/GOWJ_2012_04_23_Jack_Initial_Crack_2026_08_15/jack_initial_crack_summary.json",
+      "sourceBytes": 1445,
+      "sourceSha256": "41bfb58f7493e8c40c40a76d23a728a78c98acb421da3f21612b62adc998add5",
+      "destination": "evidence/legacy-reports/xbox360-2013/jack-build/jack_initial_crack_summary.json",
+      "destinationBytes": 1046,
+      "destinationSha256": "f407fd1d5eccbf554aec282f861d6e1c315c14f1cc3f75c4dc813dc7792e15bf",
+      "transform": "replace machine-specific roots with ${GOWJ_JACK_ORIGINAL_ROOT}, ${GOWJ_JACK_BUILD_ROOT}, ${GOWJ_JACK_REPORT_ROOT}, ${GOWJ_X360_ROOT}, and ${GOWJ_X360_DLC_ROOT}"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-report",
+      "source": "03_REPORTS_AND_PROOFS/GOWJ_Xbox360_2013/GOWJ_2012_04_23_Jack_Initial_Crack_2026_08_15/jack_map_package_inventory.csv",
+      "sourceBytes": 21396,
+      "sourceSha256": "df88cd38d6daea461a97b0aae5936776273f8f698d97b40aef5f3506cbd32d50",
+      "destination": "evidence/legacy-reports/xbox360-2013/jack-build/jack_map_package_inventory.csv",
+      "destinationBytes": 21396,
+      "destinationSha256": "df88cd38d6daea461a97b0aae5936776273f8f698d97b40aef5f3506cbd32d50",
+      "transform": "replace machine-specific roots with ${GOWJ_JACK_ORIGINAL_ROOT}, ${GOWJ_JACK_BUILD_ROOT}, ${GOWJ_JACK_REPORT_ROOT}, ${GOWJ_X360_ROOT}, and ${GOWJ_X360_DLC_ROOT}"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-report",
+      "source": "03_REPORTS_AND_PROOFS/GOWJ_Xbox360_2013/GOWJ_2012_04_23_Jack_Initial_Crack_2026_08_15/jack_map_package_summary.md",
+      "sourceBytes": 3472,
+      "sourceSha256": "161f5a5fde23b0e4430322a6bbe013bf873ad4bae3f16fafe804b356dbf35ad4",
+      "destination": "evidence/legacy-reports/xbox360-2013/jack-build/jack_map_package_summary.md",
+      "destinationBytes": 3472,
+      "destinationSha256": "161f5a5fde23b0e4430322a6bbe013bf873ad4bae3f16fafe804b356dbf35ad4",
+      "transform": "replace machine-specific roots with ${GOWJ_JACK_ORIGINAL_ROOT}, ${GOWJ_JACK_BUILD_ROOT}, ${GOWJ_JACK_REPORT_ROOT}, ${GOWJ_X360_ROOT}, and ${GOWJ_X360_DLC_ROOT}"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-report",
+      "source": "03_REPORTS_AND_PROOFS/GOWJ_Xbox360_2013/GOWJ_2012_04_23_Jack_Initial_Crack_2026_08_15/jack_maps_absent_from_retail_judgment.csv",
+      "sourceBytes": 5684,
+      "sourceSha256": "b61aa414d291e8fffb442ff8c4a792a5a5e6a1cb069a4d40020d8eb8f5c6de03",
+      "destination": "evidence/legacy-reports/xbox360-2013/jack-build/jack_maps_absent_from_retail_judgment.csv",
+      "destinationBytes": 5684,
+      "destinationSha256": "b61aa414d291e8fffb442ff8c4a792a5a5e6a1cb069a4d40020d8eb8f5c6de03",
+      "transform": "replace machine-specific roots with ${GOWJ_JACK_ORIGINAL_ROOT}, ${GOWJ_JACK_BUILD_ROOT}, ${GOWJ_JACK_REPORT_ROOT}, ${GOWJ_X360_ROOT}, and ${GOWJ_X360_DLC_ROOT}"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-report",
+      "source": "03_REPORTS_AND_PROOFS/GOWJ_Xbox360_2013/GOWJ_2012_04_23_Jack_Initial_Crack_2026_08_15/jack_maps_absent_from_retail_judgment.md",
+      "sourceBytes": 3590,
+      "sourceSha256": "d42582d7be175fb2cc7ae1f50e893c3bffd0b698a7ca6ddc862af33fbd81d4ef",
+      "destination": "evidence/legacy-reports/xbox360-2013/jack-build/jack_maps_absent_from_retail_judgment.md",
+      "destinationBytes": 3318,
+      "destinationSha256": "db9cb6397b5a3be15e90f17b50e9400c80a282809453a2d10c95aa2ec0a42ba0",
+      "transform": "replace machine-specific roots with ${GOWJ_JACK_ORIGINAL_ROOT}, ${GOWJ_JACK_BUILD_ROOT}, ${GOWJ_JACK_REPORT_ROOT}, ${GOWJ_X360_ROOT}, and ${GOWJ_X360_DLC_ROOT}"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-report",
+      "source": "03_REPORTS_AND_PROOFS/GOWJ_Xbox360_2013/GOWJ_2012_04_23_Jack_Initial_Crack_2026_08_15/jack_package_prefix_counts.csv",
+      "sourceBytes": 629,
+      "sourceSha256": "a19ae6b385f5ad2a7c268982a753bf4167d3fd01b3625672725d7273316efffa",
+      "destination": "evidence/legacy-reports/xbox360-2013/jack-build/jack_package_prefix_counts.csv",
+      "destinationBytes": 629,
+      "destinationSha256": "a19ae6b385f5ad2a7c268982a753bf4167d3fd01b3625672725d7273316efffa",
+      "transform": "replace machine-specific roots with ${GOWJ_JACK_ORIGINAL_ROOT}, ${GOWJ_JACK_BUILD_ROOT}, ${GOWJ_JACK_REPORT_ROOT}, ${GOWJ_X360_ROOT}, and ${GOWJ_X360_DLC_ROOT}"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-report",
+      "source": "03_REPORTS_AND_PROOFS/GOWJ_Xbox360_2013/GOWJ_2012_04_23_Jack_Initial_Crack_2026_08_15/jack_vs_retail_package_diff.csv",
+      "sourceBytes": 132859,
+      "sourceSha256": "c563d3586090f74556c9c8fef4263ce1099f50784529a313c24622214070af1e",
+      "destination": "evidence/legacy-reports/xbox360-2013/jack-build/jack_vs_retail_package_diff.csv",
+      "destinationBytes": 132859,
+      "destinationSha256": "c563d3586090f74556c9c8fef4263ce1099f50784529a313c24622214070af1e",
+      "transform": "replace machine-specific roots with ${GOWJ_JACK_ORIGINAL_ROOT}, ${GOWJ_JACK_BUILD_ROOT}, ${GOWJ_JACK_REPORT_ROOT}, ${GOWJ_X360_ROOT}, and ${GOWJ_X360_DLC_ROOT}"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-report",
+      "source": "03_REPORTS_AND_PROOFS/GOWJ_Xbox360_2013/GOWJ_2012_04_23_Jack_Initial_Crack_2026_08_15/jack_xex_pdb_xdb_hashes.csv",
+      "sourceBytes": 5948,
+      "sourceSha256": "0e87eb9835e8b0327f8a4b1cc234f02f2641e6d40cf3213f7e15b1c24b243683",
+      "destination": "evidence/legacy-reports/xbox360-2013/jack-build/jack_xex_pdb_xdb_hashes.csv",
+      "destinationBytes": 5948,
+      "destinationSha256": "0e87eb9835e8b0327f8a4b1cc234f02f2641e6d40cf3213f7e15b1c24b243683",
+      "transform": "replace machine-specific roots with ${GOWJ_JACK_ORIGINAL_ROOT}, ${GOWJ_JACK_BUILD_ROOT}, ${GOWJ_JACK_REPORT_ROOT}, ${GOWJ_X360_ROOT}, and ${GOWJ_X360_DLC_ROOT}"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-report",
+      "source": "03_REPORTS_AND_PROOFS/GOWJ_Xbox360_2013/GOWJ_2012_04_23_Jack_Initial_Crack_2026_08_15/jack_xgd_layout_files.csv",
+      "sourceBytes": 799,
+      "sourceSha256": "b5a47fb32e6438d21092a3e1751907322e8c5285b5539d9ad5378ba438d89bdd",
+      "destination": "evidence/legacy-reports/xbox360-2013/jack-build/jack_xgd_layout_files.csv",
+      "destinationBytes": 799,
+      "destinationSha256": "b5a47fb32e6438d21092a3e1751907322e8c5285b5539d9ad5378ba438d89bdd",
+      "transform": "replace machine-specific roots with ${GOWJ_JACK_ORIGINAL_ROOT}, ${GOWJ_JACK_BUILD_ROOT}, ${GOWJ_JACK_REPORT_ROOT}, ${GOWJ_X360_ROOT}, and ${GOWJ_X360_DLC_ROOT}"
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "legacy-report",
+      "source": "03_REPORTS_AND_PROOFS/GOWJ_Xbox360_2013/GOWJ_2012_04_23_Jack_Initial_Crack_2026_08_15/README_GOWJ_2012_04_23_JACK_INITIAL_CRACK.md",
+      "sourceBytes": 2334,
+      "sourceSha256": "f9860527cf5a20b4b88abcb2881550d7972a60ad0241854ca77f70d4e2fb7a86",
+      "destination": "evidence/legacy-reports/xbox360-2013/jack-build/README_GOWJ_2012_04_23_JACK_INITIAL_CRACK.md",
+      "destinationBytes": 2200,
+      "destinationSha256": "502fdc9d4286b696c1c50129a3cc0bd2a5fe45fcd1d13a8e5af2d5fe5f8aedef",
+      "transform": "replace machine-specific roots with ${GOWJ_JACK_ORIGINAL_ROOT}, ${GOWJ_JACK_BUILD_ROOT}, ${GOWJ_JACK_REPORT_ROOT}, ${GOWJ_X360_ROOT}, and ${GOWJ_X360_DLC_ROOT}"
+    }
+  ],
+  "externalOnly": [
+    {
+      "platform": "xbox360-2013",
+      "kind": "native-decoder-binary",
+      "source": "02_ACTIVE_TOOLS/GOWJ_TARGETED_TEXTURE_EXTRACTOR/GOWJ_LZX_X64.dll",
+      "bytes": 24064,
+      "sha256": "9e04f5ce410c749e44edafff192148c4b9ff485959ffd95ee2bf3da0c773cadb",
+      "externalOnly": true
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "python-cache",
+      "source": "02_ACTIVE_TOOLS/GOWJ_TARGETED_TEXTURE_EXTRACTOR/__pycache__/gowj_targeted_asset_dump.cpython-311.pyc",
+      "bytes": 78644,
+      "sha256": "bbc7a456e6ba243ad2624287cf529e96ac2d9ffd98d7ffb845d97ebeade2db5b",
+      "externalOnly": true
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "python-cache",
+      "source": "02_ACTIVE_TOOLS/GOWJ_TARGETED_TEXTURE_EXTRACTOR/__pycache__/gowj_targeted_asset_dump.cpython-312.pyc",
+      "bytes": 68191,
+      "sha256": "54c988649c567421add19fcfd1ac160e96b79556b7682e58c4f012e59748e7ef",
+      "externalOnly": true
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "expanded-umodel-list",
+      "source": "03_REPORTS_AND_PROOFS/GOWJ_Xbox360_2013/GOWJ_2012_04_23_Jack_Initial_Crack_2026_08_15/umodel_list_MP_Centennial.txt",
+      "bytes": 1270159,
+      "sha256": "95fdb94f2cf98fb09fdd47564ec93a628dd29ac690f23f3e429e52b1bf0de5b1",
+      "externalOnly": true
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "expanded-umodel-list",
+      "source": "03_REPORTS_AND_PROOFS/GOWJ_Xbox360_2013/GOWJ_2012_04_23_Jack_Initial_Crack_2026_08_15/umodel_list_MP_NickTown.txt",
+      "bytes": 601826,
+      "sha256": "97b2dc74cef53bb31e2d55c75f4d26e84366580ff22002eadfb0ce84f198337a",
+      "externalOnly": true
+    },
+    {
+      "platform": "xbox360-2013",
+      "kind": "generated-proof-archive",
+      "source": "03_REPORTS_AND_PROOFS/GOWJ_Xbox360_2013/MP_Rooftops_RoofRound_Ehole_Gold_Test_2026_08/GOWJ_MP_Rooftops_RoofRound_Ehole_GOLD_TEST.zip",
+      "bytes": 2873598,
+      "sha256": "b4fcab7dd2c69e83d525738b49341ca1d13234232506e37a94d1aacec4dfff91",
+      "externalOnly": true
+    }
+  ],
+  "externalReportTreeSummary": {
+    "source": "03_REPORTS_AND_PROOFS/GOWJ_Xbox360_2013",
+    "files": 15,
+    "bytes": 5079570,
+    "byExtension": [
+      {
+        "extension": ".csv",
+        "files": 8,
+        "bytes": 323146
+      },
+      {
+        "extension": ".json",
+        "files": 1,
+        "bytes": 1445
+      },
+      {
+        "extension": ".md",
+        "files": 3,
+        "bytes": 9396
+      },
+      {
+        "extension": ".txt",
+        "files": 2,
+        "bytes": 1871985
+      },
+      {
+        "extension": ".zip",
+        "files": 1,
+        "bytes": 2873598
+      }
+    ]
+  }
+}

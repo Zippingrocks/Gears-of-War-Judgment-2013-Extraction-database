@@ -1,0 +1,56 @@
+{
+  "package": {
+    "sha256": "c7f6220b432a3db95edf32d508bddbad9c44247bcf5afb76b68a333e1bf61bfd",
+    "version": 846,
+    "compressed_chunks": 55,
+    "all_chunks_decompressed_exact_size": true,
+    "name_count": 5456,
+    "import_count": 885,
+    "export_count": 24439,
+    "name_table_end_equals_import_offset": true,
+    "import_table_end_equals_export_offset": true,
+    "export_table_end_equals_depends_offset": true
+  },
+  "texture_native_layout": {
+    "texture2d_exports": 256,
+    "textures_cache_texture2d_exports": 234,
+    "textures_cache_external_mip_ranges": 635,
+    "external_bulk_flags": "0x81 = separate file plus LZX-compressed bulk",
+    "mip_record_fields": [
+      "BulkDataFlags",
+      "ElementCount / uncompressed size",
+      "BulkDataSizeOnDisk",
+      "BulkDataOffsetInFile",
+      "inline payload when applicable",
+      "SizeX",
+      "SizeY"
+    ]
+  },
+  "exact_pixel_tests": [
+    {
+      "export_index": 24322,
+      "asset": "GOW_Exteriors7.Barrels.Neutral_Barrel_diffuse_new",
+      "format": "PF_DXT1",
+      "mip": "64x64 embedded",
+      "result": "pixel-for-pixel identical to prior validated PNG"
+    },
+    {
+      "export_index": 24202,
+      "asset": "COG_RavensNest_ExteriorDecos.SM.Materials.COG_RavensNest_ExteriorDecos_TankContainer_01_D",
+      "format": "PF_DXT5",
+      "mip": "64x64 embedded",
+      "result": "pixel-for-pixel identical to prior validated PNG"
+    }
+  ],
+  "external_cache_proof": {
+    "cache": "Lighting.tfc",
+    "asset": "DirectionalMaxComponent0_1",
+    "format": "PF_DXT1",
+    "mip": "1024x1024",
+    "compressed_range_size": 207056,
+    "decompressed_size": 524288,
+    "outer_ue3_lzx_blocks": 4,
+    "all_xmem_blocks_decompressed": true,
+    "xbox_detile_and_png_decode": true
+  }
+}

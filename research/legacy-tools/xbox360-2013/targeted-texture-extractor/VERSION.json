@@ -1,0 +1,8 @@
+{
+  "tool": "GOWJ MP_Skyline Targeted Texture Extractor",
+  "version": "1.0.0-takeover",
+  "date": "2026-06-15",
+  "target": "Gears of War: Judgment Xbox 360 MP_Skyline",
+  "known_package_sha256": "c7f6220b432a3db95edf32d508bddbad9c44247bcf5afb76b68a333e1bf61bfd",
+  "native_decoder_sha256": "9e04f5ce410c749e44edafff192148c4b9ff485959ffd95ee2bf3da0c773cadb"
+}

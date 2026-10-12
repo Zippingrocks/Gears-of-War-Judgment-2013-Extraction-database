@@ -1,0 +1,25 @@
+{
+    "SourceMovedFrom":  "${GOWJ_JACK_ORIGINAL_ROOT}",
+    "CurrentPath":  "${GOWJ_JACK_BUILD_ROOT}",
+    "ReportPath":  "${GOWJ_JACK_REPORT_ROOT}",
+    "GeneratedAt":  "2026-08-15T20:33:16",
+    "TotalFiles":  1404,
+    "TotalBytes":  5651326128,
+    "BuildProperties":  {
+                            "engineVersion":  "9580",
+                            "timestampForBVT":  "2012-04-13_19.36.25",
+                            "changelistBuiltFrom":  "183825"
+                        },
+    "CookedPackageCount":  1288,
+    "XgdLayoutCount":  8,
+    "BinaryHashCount":  32,
+    "RetailComparison":  {
+                             "RetailCookedPath":  "${GOWJ_X360_ROOT}",
+                             "JackPackageCount":  1288,
+                             "RetailPackageCount":  1474,
+                             "OnlyInJack":  595,
+                             "OnlyInRetail":  781,
+                             "CommonSizeDiff":  545,
+                             "CommonSameSize":  148
+                         }
+}

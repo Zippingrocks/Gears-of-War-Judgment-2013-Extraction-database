@@ -1,0 +1,31 @@
+GOWJ_LZX_X64.dll build notes
+============================
+
+Purpose:
+  Decompress Xbox 360 XMem-framed LZX blocks used inside Gears of War:
+  Judgment UE3 package and bulk-data compression.
+
+Export:
+  int __cdecl GOWJLZXDecompress(
+      const unsigned char* src,
+      unsigned int src_len,
+      unsigned char* dst,
+      unsigned int dst_len,
+      unsigned int* written,
+      unsigned int* consumed);
+
+Architecture:
+  PE32+ x86-64 Windows DLL.
+
+Implementation:
+  The LZX core is libmspack 0.10.1 lzxd.c. The wrapper provides the Xbox XMem
+  frame reader and an in-memory mspack system. Source used for this build is in
+  native_source. libmspack is licensed under LGPL-2.1; see the included license.
+
+XMem framing handled by the wrapper:
+  FF uu uu cc cc  (explicit uncompressed and compressed frame sizes)
+  cc cc           (compressed frame size)
+
+The LZX history window is 17 bits / 128 KiB. XMem output frames are 32 KiB.
+The DLL is single-threaded because it uses a fixed internal allocation arena.
+The Python extractor invokes it serially.

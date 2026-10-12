@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/evidence.schema.json",
+  "id": "gowj-package-role-suffixes",
+  "revision": 1,
+  "state": "observed",
+  "confidence": "medium",
+  "scope": {
+    "game": "gears-of-war-judgment",
+    "platform": "xbox360-2013",
+    "build": "retail-university-and-museum-research"
+  },
+  "claim": "Observed Judgment map-family suffixes commonly distinguish persistent/root packages (_P), main environment geometry (_M), support/gameplay/FX content (_S), auxiliary/action/audio/encounter content (_A), and localization companions (_LOC_INT).",
+  "evidence": [
+    {
+      "kind": "legacy-database",
+      "ref": "research/legacy-imports/xbox360-2013/folded-database.md",
+      "detail": "Observed package roles in the preserved Judgment extraction summary."
+    }
+  ],
+  "limitations": [
+    "Suffix roles are discovery heuristics, not a complete streaming specification.",
+    "Native references and runtime selection must prove package closure for each map family."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Game extraction repository metadata",
+  "type": "object",
+  "required": ["id", "title", "repositoryStatus", "engineFamily", "platforms"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "const": "gears-of-war-judgment" },
+    "title": { "const": "Gears of War: Judgment" },
+    "repositoryStatus": { "enum": ["research", "experimental", "supported"] },
+    "engineFamily": { "type": "string" },
+    "platforms": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "displayName", "releaseYear", "status", "anchorMap"],
+        "properties": {
+          "id": { "const": "xbox360-2013" },
+          "displayName": { "type": "string" },
+          "releaseYear": { "const": 2013 },
+          "status": { "enum": ["research", "experimental", "supported"] },
+          "anchorMap": { "type": ["string", "null"] }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
+

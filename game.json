@@ -1,0 +1,16 @@
+{
+  "$schema": "./schemas/game.schema.json",
+  "id": "gears-of-war-judgment",
+  "title": "Gears of War: Judgment",
+  "repositoryStatus": "research",
+  "engineFamily": "Unreal Engine 3",
+  "platforms": [
+    {
+      "id": "xbox360-2013",
+      "displayName": "Xbox 360 retail",
+      "releaseYear": 2013,
+      "status": "research",
+      "anchorMap": "MP_Skyline"
+    }
+  ]
+}

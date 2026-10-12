@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/evidence.schema.json",
+  "id": "gowj-mp-skyline-texture-pipeline",
+  "revision": 1,
+  "state": "validated",
+  "confidence": "high",
+  "scope": {
+    "game": "gears-of-war-judgment",
+    "platform": "xbox360-2013",
+    "build": "retail-mp-skyline",
+    "packages": ["MP_Skyline.xxx", "Textures.tfc"],
+    "packageSha256": "c7f6220b432a3db95edf32d508bddbad9c44247bcf5afb76b68a333e1bf61bfd"
+  },
+  "claim": "For the exact hashed MP_Skyline package, all 55 package chunks reconstruct to declared sizes; 256 Texture2D exports are indexed, 234 reference Textures.tfc, and 635 external mip ranges are resolved through LZX/XMem decompression, Xbox detiling, endian conversion, and supported desktop decoding.",
+  "evidence": [
+    {
+      "kind": "test-results",
+      "ref": "research/legacy-tools/xbox360-2013/targeted-texture-extractor/PROVEN_TEST_RESULTS.json"
+    },
+    {
+      "kind": "exact-package-manifest",
+      "ref": "research/legacy-tools/xbox360-2013/targeted-texture-extractor/MP_Skyline_TEXTURE_MIP_MANIFEST.json"
+    },
+    {
+      "kind": "package-proof",
+      "ref": "research/legacy-tools/xbox360-2013/targeted-texture-extractor/MP_Skyline_PACKAGE_PROOF.json"
+    }
+  ],
+  "limitations": [
+    "The mip manifest is valid only for the recorded package SHA-256.",
+    "Ten referenced external packages were absent from the available Skyline archive.",
+    "Texture decoding does not by itself reproduce UE3 material graphs or runtime shader behavior."
+  ]
+}

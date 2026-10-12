@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/evidence.schema.json",
+  "id": "gowj-university-static-reconstruction",
+  "revision": 1,
+  "state": "decoded",
+  "confidence": "high",
+  "scope": {
+    "game": "gears-of-war-judgment",
+    "platform": "xbox360-2013",
+    "build": "retail-university-package-set",
+    "objects": ["StaticMesh", "FracturedStaticMesh", "StaticMeshCollectionActor", "DecalComponent"]
+  },
+  "claim": "The preserved University run reports 20,697 clean static rows, 20,634 render-covered rows, 63 fallback rows, 9,674,543 instanced render triangles, and 525 decal cards.",
+  "evidence": [
+    {
+      "kind": "legacy-database",
+      "ref": "research/legacy-imports/xbox360-2013/folded-database.md",
+      "detail": "University result in the preserved Judgment extraction summary."
+    }
+  ],
+  "limitations": [
+    "The denominator covers the tested static scene, not all visual or runtime layers.",
+    "Ammopickup_Case and BasicCubeModel remained unresolved external mesh references.",
+    "BSP, terrain, skeletal actors, materials, lightmaps, streaming closure, and runtime visibility require separate evidence."
+  ]
+}

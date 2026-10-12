@@ -1,0 +1,40 @@
+name: Format investigation
+description: Record a scoped Gears of War: Judgment native-format or reconstruction question.
+title: "[Research] "
+labels: ["research"]
+body:
+  - type: input
+    id: build
+    attributes:
+      label: Xbox 360 build or media identity
+      placeholder: Retail region, media ID, title update, or source hash
+    validations:
+      required: true
+  - type: input
+    id: scope
+    attributes:
+      label: Native package/object scope
+      placeholder: SP_Outpost_07.xxx / export index / property path
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: Observation and hypothesis
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence references
+      description: Include hashes, offsets, identifiers, and commands. Do not attach game payloads.
+    validations:
+      required: true
+  - type: textarea
+    id: completion
+    attributes:
+      label: Promotion test
+      description: What deterministic result would move this into maintained source?
+    validations:
+      required: true
+

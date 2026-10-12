@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/evidence.schema.json",
+  "id": "gowj-museum-static-reconstruction",
+  "revision": 1,
+  "state": "decoded",
+  "confidence": "high",
+  "scope": {
+    "game": "gears-of-war-judgment",
+    "platform": "xbox360-2013",
+    "build": "retail-museum-package-set",
+    "packageCount": 59,
+    "objects": ["StaticMesh", "FracturedStaticMesh", "StaticMeshCollectionActor", "DecalComponent"]
+  },
+  "claim": "The preserved Museum run reports 22,916 placement rows, 22,869 clean/static rows, 22,861 static render rows, 8 fallback rows, 645 unique static meshes, 23,004 model instances, and 11,365,456 instanced render triangles across 59 packages.",
+  "evidence": [
+    {
+      "kind": "legacy-database",
+      "ref": "research/legacy-imports/xbox360-2013/folded-database.md",
+      "detail": "Museum result in the preserved Judgment extraction summary."
+    }
+  ],
+  "limitations": [
+    "BasicCubeModel remained the named fallback mesh.",
+    "The result does not establish BSP, terrain, skeletal, material, lighting, or runtime-streaming completeness."
+  ]
+}

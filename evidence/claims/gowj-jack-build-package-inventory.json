@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/evidence.schema.json",
+  "id": "gowj-jack-build-package-inventory",
+  "revision": 1,
+  "state": "observed",
+  "confidence": "high",
+  "scope": {
+    "game": "gears-of-war-judgment",
+    "platform": "xbox360-2013",
+    "build": "jack-2012-04-23-cl-183825"
+  },
+  "claim": "The preserved Jack-build inventory records 1,404 files, 5,651,326,128 bytes, 1,288 cooked packages, and 491 map-like packages; an exact-name comparison separates prototype-only, retail-only, and changed package sets.",
+  "evidence": [
+    {
+      "kind": "legacy-report",
+      "ref": "evidence/legacy-reports/xbox360-2013/jack-build/jack_initial_crack_summary.json"
+    },
+    {
+      "kind": "legacy-report",
+      "ref": "evidence/legacy-reports/xbox360-2013/jack-build/jack_map_package_summary.md"
+    }
+  ],
+  "limitations": [
+    "Jack is a pre-release build and is not retail package-membership evidence.",
+    "Exact-name and file-size comparisons do not prove semantic equivalence."
+  ]
+}
